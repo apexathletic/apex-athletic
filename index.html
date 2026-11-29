@@ -61,13 +61,62 @@
     </section>
 
     <section class="collection section" id="shop">
-      <div class="section-heading"><div><div class="section-label">03 / APEX KOLLEKSİYON</div><h2>AZ VE<br><span>ÖZ.</span></h2></div><p>Hareket özgürlüğü ve sade tasarım fikrinden ilham alan konsept koleksiyon.</p></div>
-      <div class="product-grid">
-        <article class="product"><div class="product-visual visual-tee"><span>APEX / 001</span><b> A </b></div><div class="product-meta"><div><h3>APEX TRAINING TEE</h3><p>Minimal antrenman tişörtü · Konsept ürün</p></div><strong>₺899</strong></div></article>
-        <article class="product"><div class="product-visual visual-bottle"><span>APEX / 002</span><b>HYDRATE</b></div><div class="product-meta"><div><h3>APEX BOTTLE</h3><p>Günlük kullanım matarası · Konsept ürün</p></div><strong>₺499</strong></div></article>
-        <article class="product"><div class="product-visual visual-bag"><span>APEX / 003</span><b>MOVE<br>FORWARD</b></div><div class="product-meta"><div><h3>APEX DUFFLE</h3><p>Spor çantası · Konsept ürün</p></div><strong>₺1.299</strong></div></article>
-      </div><p class="fine-print">* Ürünler okul projesi kapsamında hazırlanmış konsept tasarımlardır; gerçek satış yapılmamaktadır.</p>
-    </section>
+  <div class="section-heading">
+    <div>
+      <div class="section-label">03 / APEX KOLLEKSİYON</div>
+      <h2>AZ VE<br><span>ÖZ.</span></h2>
+    </div>
+    <p>Hareket özgürlüğü ve sade tasarım fikrinden ilham alan konsept koleksiyon.</p>
+  </div>
+
+  <div class="product-grid">
+
+    <article class="product">
+      <div class="product-visual">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85" alt="Antrenman tişörtü">
+        <span>APEX / 001</span>
+      </div>
+      <div class="product-meta">
+        <div>
+          <h3>APEX TRAINING TEE</h3>
+          <p>Minimal antrenman tişörtü · Konsept ürün</p>
+        </div>
+        <strong>₺899</strong>
+      </div>
+    </article>
+
+    <article class="product">
+      <div class="product-visual">
+        <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=85" alt="Sporcu matarası">
+        <span>APEX / 002</span>
+      </div>
+      <div class="product-meta">
+        <div>
+          <h3>APEX BOTTLE</h3>
+          <p>Günlük kullanım matarası · Konsept ürün</p>
+        </div>
+        <strong>₺499</strong>
+      </div>
+    </article>
+
+    <article class="product">
+      <div class="product-visual">
+        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85" alt="Spor çantası">
+        <span>APEX / 003</span>
+      </div>
+      <div class="product-meta">
+        <div>
+          <h3>APEX DUFFLE</h3>
+          <p>Spor çantası · Konsept ürün</p>
+        </div>
+        <strong>₺1.299</strong>
+      </div>
+    </article>
+
+  </div>
+
+  <p class="fine-print">* Ürünler okul projesi kapsamında hazırlanmış konsept tasarımlardır; gerçek satış yapılmamaktadır.</p>
+</section>
 
     <section class="join section" id="join">
       <div class="join-copy"><div class="section-label">04 / İLETİŞİM & KATILIM</div><h2>HİKÂYEN<br><span>BURADA</span><br>BAŞLASIN.</h2><p>APEX ATHLETIC hakkında bilgi almak veya proje topluluğumuza katılmak için formu doldur.</p><div class="contact-note"><span>✳</span> HAREKETİNİ SEÇ. KENDİ YOLUNU OLUŞTUR.</div></div>
@@ -83,5 +132,32 @@
   </main>
 
   <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">A</span><span>APEX<small>ATHLETIC</small></span></a><p>HER GÜN BİR ADIM İLERİ.</p><div><a href="#about">HAKKIMIZDA</a><a href="#programs">PROGRAMLAR</a><a href="#join">İLETİŞİM</a></div><small>© 2026 APEX ATHLETIC. OKUL PROJESİ.</small></footer>
+    .product-visual {
+  position: relative;
+  overflow: hidden;
+}
+
+.product-visual img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.product-visual:hover img {
+  transform: scale(1.06);
+}
+
+.product-visual > span {
+  position: absolute;
+  z-index: 2;
+  top: 18px;
+  left: 18px;
+  background: rgba(255,255,255,.85);
+  padding: 7px 10px;
+  color: #111;
+}
 </body>
 </html>
