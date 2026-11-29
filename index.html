@@ -132,32 +132,35 @@
   </main>
 
   <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">A</span><span>APEX<small>ATHLETIC</small></span></a><p>HER GÜN BİR ADIM İLERİ.</p><div><a href="#about">HAKKIMIZDA</a><a href="#programs">PROGRAMLAR</a><a href="#join">İLETİŞİM</a></div><small>© 2026 APEX ATHLETIC. OKUL PROJESİ.</small></footer>
-    .product-visual {
+   .product-visual {
+  height: 330px;
+  background: #d8d8d2;
   position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   overflow: hidden;
 }
 
 .product-visual img {
-  position: absolute;
-  inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  transition: transform .5s ease;
-}
-
-.product-visual:hover img {
-  transform: scale(1.06);
+  object-fit: contain;
+  padding: 25px;
+  position: relative;
+  z-index: 1;
 }
 
 .product-visual > span {
   position: absolute;
-  z-index: 2;
   top: 18px;
   left: 18px;
-  background: rgba(255,255,255,.85);
-  padding: 7px 10px;
+  z-index: 3;
+  background: #d9ff36;
   color: #111;
+  padding: 7px 10px;
+  font-size: 9px;
+  letter-spacing: 2px;
 }
 </body>
 </html>
