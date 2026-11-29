@@ -1,4 +1,4 @@
-# APEX ATHLETIC — Okul Projesi
+# APEX ATHLETIC — 
 
 Premium, siyah ve modern görünümlü spor/fitness markası web sitesi. HTML, CSS ve JavaScript ile hazırlanmıştır. Üyelik başvuruları Supabase veritabanına kaydedilir.
 
