@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="APEX ATHLETIC — Her gün bir adım ileri. Antrenman, hareket ve spor yaşamı.">
+  <title>APEX ATHLETIC — Her gün bir adım ileri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="announcement">APEX ATHLETIC <span>·</span> HAREKET ET. GELİŞ. TEKRARLA.</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="APEX ana sayfa"><span class="brand-mark">A</span><span>APEX<small>ATHLETIC</small></span></a>
+    <button class="menu-toggle" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#about">Hakkımızda</a><a href="#programs">Programlar</a><a href="#shop">Koleksiyon</a><a href="#join" class="nav-cta">Bize Katıl <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div><div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="line"></span> PERFORMANSIN YENİ TANIMI</p>
+        <h1>LIMITS ARE<br><em>MADE TO MOVE.</em></h1>
+        <p class="hero-copy">Gücünü keşfet. Kendi ritmini bul. Her gün bir adım ileri.</p>
+        <div class="hero-actions"><a class="button button-light" href="#programs">PROGRAMLARI KEŞFET <span>↗</span></a><a class="text-link" href="#about">HİKÂYEMİZ <span>↓</span></a></div>
+      </div>
+      <div class="hero-index"><span>01</span> / 04</div>
+      <div class="hero-vertical">DISCIPLINE IS A DAILY CHOICE</div>
+    </section>
+
+    <section class="ticker" aria-label="Marka ilkeleri"><div>MOVE WITH PURPOSE <b>✳</b> BUILD YOUR ROUTINE <b>✳</b> STAY IN MOTION <b>✳</b> MOVE WITH PURPOSE <b>✳</b></div></section>
+
+    <section class="intro section" id="about">
+      <div class="section-label">01 / APEX HAKKINDA</div>
+      <div class="intro-grid">
+        <h2>GÜÇ, BİR<br><span>ALIŞKANLIKTIR.</span></h2>
+        <div class="intro-text"><p>APEX ATHLETIC; hareketi, disiplini ve sürdürülebilir gelişimi merkeze alan yeni nesil bir spor yaşam markasıdır.</p><p>Bizim için ilerleme tek bir sonuçtan ibaret değil. Önemli olan kendine uygun hedefler belirlemek, düzenli hareket etmek ve yolculuğun tadını çıkarmak.</p><a class="under-link" href="#join">APEX DÜNYASINA KATIL <span>↗</span></a></div>
+      </div>
+      <div class="stats"><div><strong>01</strong><span>HERKESİN BİR BAŞLANGICI VAR</span></div><div><strong>24/7</strong><span>HAREKET ETMEK İÇİN FIRSAT</span></div><div><strong>∞</strong><span>GELİŞİM YOLCULUĞU</span></div></div>
+    </section>
+
+    <section class="program-section section" id="programs">
+      <div class="section-heading"><div><div class="section-label">02 / ANTRENMAN</div><h2>KENDİ<br><span>ROTANI ÇİZ.</span></h2></div><p>İhtiyacına ve deneyim seviyene uygun hareket alanını keşfet.</p></div>
+      <div class="program-grid">
+        <article class="program-card card-strength"><div class="card-top">01 / STRENGTH</div><div><h3>KUVVET<br>ANTRENMANI</h3><p>Temel hareketler ve kontrollü güç çalışması.</p><a href="#join">KEŞFET ↗</a></div></article>
+        <article class="program-card card-mobility"><div class="card-top">02 / MOBILITY</div><div><h3>HAREKET<br>KABİLİYETİ</h3><p>Esneklik, denge ve daha rahat hareket.</p><a href="#join">KEŞFET ↗</a></div></article>
+        <article class="program-card card-conditioning"><div class="card-top">03 / CONDITIONING</div><div><h3>DAYANIKLILIK<br>ÇALIŞMASI</h3><p>Kondisyonunu kendi hızında geliştir.</p><a href="#join">KEŞFET ↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="manifesto">
+      <div class="manifesto-bg"></div><div class="manifesto-content"><p class="eyebrow">THE APEX MINDSET</p><h2>BUGÜN BAŞLA.<br><em>YARIN DA DEVAM ET.</em></h2><p>İstikrar, küçük adımların zamanla oluşturduğu büyük farktır.</p><a class="button button-outline" href="#join">YOLCULUĞA BAŞLA ↗</a></div>
+    </section>
+
+    <section class="collection section" id="shop">
+      <div class="section-heading"><div><div class="section-label">03 / APEX KOLLEKSİYON</div><h2>AZ VE<br><span>ÖZ.</span></h2></div><p>Hareket özgürlüğü ve sade tasarım fikrinden ilham alan konsept koleksiyon.</p></div>
+      <div class="product-grid">
+        <article class="product"><div class="product-visual visual-tee"><span>APEX / 001</span><b> A </b></div><div class="product-meta"><div><h3>APEX TRAINING TEE</h3><p>Minimal antrenman tişörtü · Konsept ürün</p></div><strong>₺899</strong></div></article>
+        <article class="product"><div class="product-visual visual-bottle"><span>APEX / 002</span><b>HYDRATE</b></div><div class="product-meta"><div><h3>APEX BOTTLE</h3><p>Günlük kullanım matarası · Konsept ürün</p></div><strong>₺499</strong></div></article>
+        <article class="product"><div class="product-visual visual-bag"><span>APEX / 003</span><b>MOVE<br>FORWARD</b></div><div class="product-meta"><div><h3>APEX DUFFLE</h3><p>Spor çantası · Konsept ürün</p></div><strong>₺1.299</strong></div></article>
+      </div><p class="fine-print">* Ürünler okul projesi kapsamında hazırlanmış konsept tasarımlardır; gerçek satış yapılmamaktadır.</p>
+    </section>
+
+    <section class="join section" id="join">
+      <div class="join-copy"><div class="section-label">04 / İLETİŞİM & KATILIM</div><h2>HİKÂYEN<br><span>BURADA</span><br>BAŞLASIN.</h2><p>APEX ATHLETIC hakkında bilgi almak veya proje topluluğumuza katılmak için formu doldur.</p><div class="contact-note"><span>✳</span> HAREKETİNİ SEÇ. KENDİ YOLUNU OLUŞTUR.</div></div>
+      <form class="join-form" id="join-form">
+        <label>AD SOYAD<input name="full_name" type="text" placeholder="Adın ve soyadın" required maxlength="80"></label>
+        <label>E-POSTA<input name="email" type="email" placeholder="ornek@mail.com" required maxlength="120"></label>
+        <label>İLGİ ALANI<select name="interest" required><option value="">Bir alan seç</option><option>Kuvvet antrenmanı</option><option>Hareket kabiliyeti</option><option>Dayanıklılık</option><option>Marka ve ürünler</option><option>Genel bilgi</option></select></label>
+        <label>MESAJIN<textarea name="message" rows="3" placeholder="Bize ne söylemek istersin?" maxlength="600"></textarea></label>
+        <button class="button button-light submit-button" type="submit">BAŞVURUYU GÖNDER <span>↗</span></button>
+        <p class="form-status" id="form-status" role="status">Form gönderimleri Supabase bağlantısı yapıldığında veritabanına kaydedilir.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">A</span><span>APEX<small>ATHLETIC</small></span></a><p>HER GÜN BİR ADIM İLERİ.</p><div><a href="#about">HAKKIMIZDA</a><a href="#programs">PROGRAMLAR</a><a href="#join">İLETİŞİM</a></div><small>© 2026 APEX ATHLETIC. OKUL PROJESİ.</small></footer>
+</body>
+</html>
