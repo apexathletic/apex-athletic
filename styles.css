@@ -47,3 +47,124 @@
   }
 }
 
+/* =================================
+   APEX ATHLETIC - ANIMATION SYSTEM
+================================= */
+
+/* Açılış animasyonu */
+.hero-content {
+  animation: heroEntrance 1.1s ease both;
+}
+
+.hero-index,
+.hero-vertical {
+  animation: fadeIn 1.4s ease both;
+}
+
+@keyframes heroEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity .8s ease, transform .8s ease;
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Program kartları */
+.program-card {
+  transition: transform .5s ease, filter .5s ease;
+}
+
+.program-card:hover {
+  transform: translateY(-9px);
+  filter: brightness(1.15);
+}
+
+/* Ürün fotoğrafları */
+.apex-product-image img {
+  transition: transform .5s ease, filter .5s ease;
+}
+
+.apex-product:hover .apex-product-image img {
+  transform: scale(1.07);
+  filter: brightness(1.12);
+}
+
+.apex-product {
+  transition: transform .4s ease;
+}
+
+.apex-product:hover {
+  transform: translateY(-6px);
+}
+
+/* Buton ışık efekti */
+.button {
+  position: relative;
+  overflow: hidden;
+  transition: transform .3s ease, background .3s ease;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+}
+
+.button-light {
+  box-shadow: 0 0 0 rgba(217, 255, 54, 0);
+}
+
+.button-light:hover {
+  box-shadow: 0 0 22px rgba(217, 255, 54, .25);
+}
+
+/* Menü geçişleri */
+.nav a {
+  transition: color .3s ease, border-color .3s ease;
+}
+
+/* İstatistikler */
+.stats strong {
+  transition: transform .3s ease;
+}
+
+.stats div:hover strong {
+  transform: scale(1.12);
+}
+
+/* Kullanıcı hareket azaltma tercihi */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
