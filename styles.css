@@ -195,3 +195,11 @@
   text-align: center !important;
 }
 
+
+.product-price {
+  color: #d9ff36 !important;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-top: 12px;
+}
