@@ -57,3 +57,40 @@ form?.addEventListener("submit", async (event) => {
     submitButton.innerHTML = 'BAŞVURUYU GÖNDER <span>↗</span>';
   }
 });
+
+/* =================================
+   APEX ATHLETIC - SCROLL ANIMATIONS
+================================= */
+
+const revealElements = document.querySelectorAll(
+  ".section-label, .intro-grid > *, .stats > div, " +
+  ".section-heading > *, .program-card, " +
+  ".manifesto-content > *, .apex-product, " +
+  ".join-copy > *, .join-form > *"
+);
+
+if ("IntersectionObserver" in window) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.12
+  });
+
+  revealElements.forEach((element, index) => {
+    element.classList.add("reveal");
+    element.style.setProperty(
+      "--reveal-delay",
+      `${(index % 3) * 100}ms`
+    );
+    observer.observe(element);
+  });
+} else {
+  revealElements.forEach((element) => {
+    element.classList.add("is-visible");
+  });
+}
