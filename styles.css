@@ -203,3 +203,25 @@
   letter-spacing: 1px;
   margin-top: 12px;
 }
+
+/* SHOP BASLIK TAM ORTALAMA */
+
+.apex-products .apex-products-heading {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  text-align: center !important;
+  margin: 0 auto 40px !important;
+}
+
+.apex-products .apex-products-heading span,
+.apex-products .apex-products-heading h2,
+.apex-products .apex-products-heading p {
+  width: 100% !important;
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
